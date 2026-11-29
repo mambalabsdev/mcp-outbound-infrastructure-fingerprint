@@ -1,5 +1,7 @@
 # Outbound Infrastructure Fingerprint MCP Server
 
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-outbound-infrastructure-fingerprint/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-outbound-infrastructure-fingerprint)
+
 [![npm](https://img.shields.io/npm/v/@mambalabsdev/mcp-outbound-infrastructure-fingerprint)](https://www.npmjs.com/package/@mambalabsdev/mcp-outbound-infrastructure-fingerprint)
 [![MCP](https://img.shields.io/badge/MCP-server-blue)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
