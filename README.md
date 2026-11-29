@@ -41,12 +41,12 @@ Measured on nine live domains: 6 of 6 detected on companies that demonstrably ru
 
 ## Pricing
 
-You pay per event on Apify, billed to your own Apify account. Prices from the live pricing record, read 2026-10-16:
+You pay per event on Apify, billed to your own Apify account. Prices from the live pricing record, read 2026-11-29:
 
 | Event | Price per event (USD) | Fires when |
 | --- | --- | --- |
 | `actor-start` | $0.00005 | Charged once when the run starts. |
-| `domain-analyzed` | $0.004 on the Free plan, down to $0.0034 on higher Apify plans | Charged once per domain analyzed. Domains that return no outbound signals, or that do not resolve, still count as analyzed and are charged. |
+| `domain-analyzed` | $0.0025 on the Free plan, down to $0.002125 on higher Apify plans | Charged once per domain analyzed. Domains that return no outbound signals, or that do not resolve, still count as analyzed and are charged. |
 
 The [actor's Apify page](https://apify.com/mambalabs/outbound-infrastructure-fingerprint) carries the current prices. Running this server consumes Apify credits.
 
