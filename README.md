@@ -1,6 +1,6 @@
 # Outbound Infrastructure Fingerprint MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-outbound-infrastructure-fingerprint/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-outbound-infrastructure-fingerprint)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-outbound-infrastructure-fingerprint/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-outbound-infrastructure-fingerprint) <a href="https://serverdex.io/server/com-mambabuilt-mcp-outbound-infrastructure-fingerprint?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Outbound Infrastructure Fingerprint: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 [![npm](https://img.shields.io/npm/v/@mambalabsdev/mcp-outbound-infrastructure-fingerprint)](https://www.npmjs.com/package/@mambalabsdev/mcp-outbound-infrastructure-fingerprint)
 [![MCP](https://img.shields.io/badge/MCP-server-blue)](https://modelcontextprotocol.io)
