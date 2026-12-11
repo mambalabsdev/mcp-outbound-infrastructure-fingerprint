@@ -10,6 +10,8 @@
 
 MCP server for the Mamba Labs [Outbound Stack Detector](https://apify.com/mambalabs/outbound-infrastructure-fingerprint) actor on Apify.
 
+![Outbound Stack Detector output sample](docs/screenshots/outbound-infrastructure-fingerprint.png)
+
 Give it a company domain. It tells your agent whether that company runs cold email outbound, and on what stack.
 
 ## Tool
