@@ -1,7 +1,7 @@
 {
   "name": "mamba-outbound-infrastructure-fingerprint",
   "displayName": "Outbound Infrastructure Fingerprint",
-  "version": "1.3.2",
+  "version": "1.3.4",
   "description": "MCP server for the Mamba Labs Outbound Infrastructure Fingerprint actor on Apify. Give it a company domain and it returns whether that company runs cold email outbound and on what stack, including the lookalike sending domains behind the program, as flat Clay-ready JSON.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-outbound-infrastructure-fingerprint@1.3.2"
+        "@mambalabsdev/mcp-outbound-infrastructure-fingerprint@1.3.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
